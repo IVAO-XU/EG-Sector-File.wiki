@@ -1,5 +1,6 @@
 Welcome to the EG-Sector-File wiki!
 
-Creating aerodrome layouts
 
-CREATING AERODROME LAYOUTS
+
+[Creating Aerodrome Layouts](https://github.com/IVAO-XU/EG-Sector-File/wiki/Aerodrome-Layouts)
+
