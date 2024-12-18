@@ -9,3 +9,5 @@ Add these profiles to your **\Aurora\Profiles** folder to get started.
 
 ##  [XU Wiki Aurora Profiles](https://wiki.ivao.aero/e/en/home/divisions/xu/other/aurora-profiles)
 
+## https://wiki.ivao.aero/e/en/home/divisions/xu/atc/new-controller/colourschemes
+
